@@ -21,7 +21,7 @@ The classic noise function! It is very similar to simplex noise, so you may not 
 #### Speed: Slow! (Average 15ms per chunk)
 #### Authors: Steve Worley, Matt Pharr, saybur
 
-Worley noise, also known as cellular noise, is by far the most unique noise algorithm include in STG, but it has the unfortunate downside of being very slow due to the amount of calculations it has to make. It creates valleys and hills based on cellular boundaries, making it much different from the others. It *won't* work out of the box and will require at least some amount of tweaking to get a playable world (If you do run it without changing anything, the range of the generated terrain will be from y200 to y255). If you don't want to do the tweaking yourself, visit the config presets page to find some examples that may work for you.
+Worley noise, also known as cellular noise, is by far the most unique noise algorithm include in STG, but it has the unfortunate downside of being very slow due to the amount of calculations it has to make. It creates valleys and hills based on cellular boundaries, making it much different from the others. It *won't* work out of the box and will require at least some amount of tweaking to get a playable world (If you do run it without changing anything, the range of the generated terrain will be from y200 to y255). If you don't want to do the tweaking yourself, visit the config presets page to find some examples that may work for you. If you want to use Worley noise but are disatisfied with it's speed, try the [optimizations listed here.](https://github.com/SuperCoder7979/simplexterrain/wiki/Optimization)
 
 ## Value Noise
 #### Config option: `VALUE`
