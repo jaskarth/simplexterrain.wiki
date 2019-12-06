@@ -1,5 +1,6 @@
 # Config Documentation
 Here you can find what all the config values represent. Numbers that don't have decimal points here only support integers!
+If you don't want to change all the values yourself, try some [config presets!](https://github.com/SuperCoder7979/simplexterrain/wiki/Config-Presets)
 
 ## configVersion
 #### Default Value: Whatever version the mod is at
