@@ -15,8 +15,8 @@ Whether to do mod compat with Winter Biomes and Traverse or not.
 Whether to add more detail to the landscape or not. This decreases performance *very* slightly.
 
 ## sacrificeAccuracyForSpeed
-#### Default Value: `false`
-Whether to make the default square function inaccurate for the sake of speed. It only affects Worley Noise.
+#### Default Value: `true`
+Whether to use a much faster but far less accurate square root function for the sake of speed. There is not much difference between this and the regular root function. It only affects Worley Noise.
 
 # Terrain configs
 
