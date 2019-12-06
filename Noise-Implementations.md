@@ -1,5 +1,5 @@
 # Noise Implementations
-Starting with Simplex Terrain Generation 0.3.0, you can choose between 4 different noise implemenations for the terrain generator to use, not just Simplex noise! Here's a list of them and how they generate:
+Starting with Simplex Terrain Generation 0.3.0, you can choose between 5 different noise implemenations for the terrain generator to use, not just Simplex noise! Here's a list of them and how they generate:
 
 *When we mention a noise algorithm works "out of the box", it means that if you leave all the configs to the default and change just the `noiseGenerator` value it will create a world that is playable.
 
