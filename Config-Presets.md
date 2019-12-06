@@ -20,6 +20,14 @@ Here you can find some working presets for noise implementations that don't work
 "baseNoiseFrequencyCoefficient": 0.55
 ```
 
+## Actually "working" Value noise
+![](https://cdn.discordapp.com/attachments/546812532070023186/652297929045835786/unknown.png)
+```
+"noiseGenerator": "VALUE"
+"baseOctaveAmount": 9
+"baseNoiseFrequencyCoefficient": 1
+```
+
 ## Hyper Flat
 ![](https://cdn.discordapp.com/attachments/651608793880461322/652327104075268116/unknown.png)
 ```
