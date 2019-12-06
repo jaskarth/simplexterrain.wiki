@@ -25,7 +25,7 @@ Here you can find some working presets for noise implementations that don't work
 ```
 "noiseGenerator": "VALUE"
 "baseOctaveAmount": 9
-"baseNoiseFrequencyCoefficient": 1
+"baseNoiseFrequencyCoefficient": 1.0
 ```
 
 ## Hyper Flat
