@@ -1,0 +1,39 @@
+# Config Presets
+Here you can find some working presets for noise implementations that don't work normally (I'm looking at you, worley noise.) You only need to change the values listed here, you can keep everything else the same.
+
+## Actually working Worley noise
+![](https://cdn.discordapp.com/attachments/546812532070023186/652303110051594250/unknown.png)
+```
+"sacrificeAccuracyForSpeed": true,
+"noiseGenerator": "WORLEY",
+"baseHeight": 40,
+"baseOctaveAmount": 10,
+"baseNoiseFrequencyCoefficient": 0.55
+```
+*Note: if you would like Worley noise to look more "right", you can disable `sacrificeAccuracyForSpeed` but from testing it doesn't have a huge impact on worldgen.*
+
+## Actually working Cubic noise
+![](https://cdn.discordapp.com/attachments/651607986661228599/652270019014819850/unknown.png)
+```
+"noiseGenerator": "CUBIC",
+"baseOctaveAmount": 10,
+"baseNoiseFrequencyCoefficient": 0.55
+```
+
+## Hyper Flat
+![](https://cdn.discordapp.com/attachments/651608793880461322/652327104075268116/unknown.png)
+```
+"noiseGenerator": "CUBIC",
+"baseOctaveAmount": 10,
+"baseNoiseFrequencyCoefficient": 1.25,
+"scaleFrequencyExponent": 40.0
+```
+
+## Foothills
+![](https://cdn.discordapp.com/attachments/651608793880461322/652333136335732756/unknown.png)
+```
+"baseOctaveAmount": 10,
+"baseNoiseFrequencyCoefficient": 0.15,
+"scaleAmplitudeHigh": 0.07,
+"scaleAmplitudeLow": 0.03
+```
