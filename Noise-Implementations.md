@@ -28,7 +28,7 @@ The classic noise function! It is very similar to Simplex noise, so you may not 
 #### Speed: Moderate (Average 12ms per chunk)
 #### Author: Job Talle
 
-Cubic noise generates very smooth terrain, similar to Simplex and Perlin noise. It's far smoother than Perlin and Simplex noise, so if you are interested in that, try Cubic noise! It generates at about the same speed at Perlin noise so it should be pretty snappy. It works out of the box, but the terrain quality is poor. Head to the config presets page to find an example that creates good terrain with Cubic noise.
+Cubic noise generates very smooth terrain, similar to Simplex and Perlin noise. It's far smoother than Perlin and Simplex noise, so if you are interested in that, try Cubic noise! It generates at about the same speed at Perlin noise so it should be pretty snappy. It works out of the box, but the terrain quality is poor. Head over to the [config presets page](https://github.com/SuperCoder7979/simplexterrain/wiki/Config-Presets) to find an example that creates good terrain with Cubic noise.
 
 ## Worley Noise
 ![](https://cdn.discordapp.com/attachments/546812532070023186/652303110051594250/unknown.png)
@@ -37,7 +37,7 @@ Cubic noise generates very smooth terrain, similar to Simplex and Perlin noise. 
 #### Speed: Slow! (Average 15ms per chunk)
 #### Authors: Steve Worley, Matt Pharr, saybur
 
-Worley noise, also known as cellular noise, is by far the most unique noise algorithm include in STG, but it has the unfortunate downside of being very slow due to the amount of calculations it has to make. It creates valleys and hills based on cellular boundaries, making it much different from the others. It *won't* work out of the box and will require at least some amount of tweaking to get a playable world (If you do run it without changing anything, the range of the generated terrain will be from y200 to y255). If you don't want to do the tweaking yourself, visit the config presets page to find some examples that may work for you. If you want to use Worley noise but are dissatisfied with it's speed, try the [optimizations listed here.](https://github.com/SuperCoder7979/simplexterrain/wiki/Optimization)
+Worley noise, also known as cellular noise, is by far the most unique noise algorithm include in STG, but it has the unfortunate downside of being very slow due to the amount of calculations it has to make. It creates valleys and hills based on cellular boundaries, making it much different from the others. It *won't* work out of the box and will require at least some amount of tweaking to get a playable world (If you do run it without changing anything, the range of the generated terrain will be from y200 to y255). If you don't want to do the tweaking yourself, visit the [config presets page](https://github.com/SuperCoder7979/simplexterrain/wiki/Config-Presets) to find some examples that may work for you. If you want to use Worley noise but are dissatisfied with it's speed, try the [optimizations listed here.](https://github.com/SuperCoder7979/simplexterrain/wiki/Optimization)
 
 ## ~~Cursed Noise~~ Valoeghese's Value Noise
 ![](https://cdn.discordapp.com/attachments/546812532070023186/652297929045835786/unknown.png)
@@ -46,4 +46,4 @@ Worley noise, also known as cellular noise, is by far the most unique noise algo
 #### Speed: Very Fast (Average 5ms per chunk)
 #### Author: Valoeghese
 
-Value Noise is much different from the rest because it is not a "true" noise function, instead just being a combination of a few linear interpolations. It creates mostly flat land but also sheer cliffs 50-60 blocks tall. Because of it's simplicity, it generates very quickly. It's fun to use but it may be a bit difficult to play on. It should "work" out of the box. This implementation of Value noise was created by Valoeghese, one of the developers of this mod.
+Value Noise is much different from the rest because it is not a "true" noise function, instead just being a combination of a few linear interpolations. It creates mostly flat land but also sheer cliffs 50-60 blocks tall. Because of it's simplicity, it generates very quickly. It's fun to use but it may be a bit difficult to play on. It should "work" out of the box, but a better version is listed on the [config presets page.](https://github.com/SuperCoder7979/simplexterrain/wiki/Config-Presets) This implementation of Value noise was created by Valoeghese, one of the developers of this mod.
