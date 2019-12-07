@@ -24,7 +24,7 @@ Here you can find some working presets for noise implementations that don't work
 ![](https://cdn.discordapp.com/attachments/651608793880461322/652674253937967134/unknown.png)
 ```
 "noiseGenerator": "VALUE"
-"baseOctaveAmount": 9
+"baseOctaveAmount": 10,
 "baseNoiseFrequencyCoefficient": 1.0
 ```
 
