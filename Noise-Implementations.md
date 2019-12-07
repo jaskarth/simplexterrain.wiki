@@ -44,9 +44,9 @@ Worley noise, also known as cellular noise, is by far the most unique noise algo
 
 ##Valoeghese's Value Noise
 ![](https://cdn.discordapp.com/attachments/651608793880461322/652674253937967134/unknown.png)
-*Sometimes you just wanna go for that broken chunk look.*
+*S M O O T H but also very hilly (not shown in this picture)*
 #### Config option: `VALUE`
 #### Speed: Very Fast (Average 5 milliseconds per chunk)
 #### Author: Valoeghese
 
-Value Noise is much different from the rest because it is not a "true" noise function, instead just being a combination of a few linear interpolations. It creates mostly flat land but also gradually sloping cliffs. Because of it's simplicity, it generates very quickly. It's fun to use but it may be a bit difficult to play on. It should work out of the box, but a better version is listed on the [config presets page.](https://github.com/SuperCoder7979/simplexterrain/wiki/Config-Presets) This implementation of Value noise was created by Valoeghese, one of the developers of this mod.
+Value Noise is much different from the rest because it is not a "true" noise function, instead just being a combination of a few linear interpolations. It creates mostly flat land but also gradually sloping cliffs. Because of it's simplicity, it generates very quickly. It should work out of the box, but it suffers from crossing the height limit semi frequently. A better version is listed on the [config presets page.](https://github.com/SuperCoder7979/simplexterrain/wiki/Config-Presets) This implementation of Value noise was created by Valoeghese, one of the developers of this mod.
