@@ -37,7 +37,7 @@ Changes between the 5 implemented noise generators. For more information [click 
 
 ## postProcessors
 #### Default value: `[]`
-Adds post processors for modifying the terrain after it's been generated. Currently there are only a couple, as this feature is still in development. Head over to the Post processors page for more information.
+Adds post processors for modifying the terrain after it's been generated. Currently there are only a couple, as this feature is still in development. Head over to the [Post processors](https://github.com/SuperCoder7979/simplexterrain/wiki/Post-Processors) page for more information.
 
 ## baseHeight
 #### Default value: `100`
