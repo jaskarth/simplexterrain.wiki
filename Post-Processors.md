@@ -1,0 +1,16 @@
+# Post Processors
+Post processors are a way that you can add optional features to your terrain generation. They are in development and are thus disabled by default, but you can enable them in the config. Here's a list:
+
+## Rivers
+![](https://cdn.discordapp.com/attachments/523251999899385875/653086568319418369/2019-12-08_17.04.57.png)
+*I swear the rivers aren't cursed!* 😳 
+#### Config name: `RIVERS`
+#### Author: Valoeghese
+Rivers flow from higher terrain to lower terrain (usually) and ultimately end up at the ocean. There are still a few bugs with them, as you can see in the screenshot.
+
+## Simplex Caves
+![](https://cdn.discordapp.com/attachments/523251999899385875/653086482306826272/unknown.png)
+*We beat Mojang to the cave update :)*
+#### Config name: `SIMPLEX_CAVES`
+#### Author: SuperCoder79
+Simplex caves are large and interconnected. They are mostly finished but require some more testing before they can be added as a default.
