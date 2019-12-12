@@ -3,20 +3,31 @@ Here you can find what all the config values represent. Numbers that don't have 
 If you don't want to change all the values yourself, try some [config presets!](https://github.com/SuperCoder7979/simplexterrain/wiki/Config-Presets)
 
 ## configVersion
-#### Default Value: Whatever version the mod is at
+#### Default value: Whatever version the mod is at
 Simplex Terrain Generation uses this value to figure out when to update the config with new values. Don't change it!
 
 ## doModCompat
-#### Default Value: `true`
+#### Default value: `true`
 Whether to do mod compat with Winter Biomes and Traverse or not.
 
 ## addDetailNoise
-#### Default Value: `true`
+#### Default value: `true`
 Whether to add more detail to the landscape or not. This decreases performance *very* slightly.
 
 ## sacrificeAccuracyForSpeed
-#### Default Value: `true`
+#### Default value: `true`
 Whether to use a much faster but far less accurate square root function for the sake of speed. There is not much difference between this and the regular root function. It only affects Worley Noise.
+
+## reloadConfigCommand
+#### Default value: `true`
+
+## optimizeChunkGenerationInvasively
+#### Default value: `true`
+Uses mixins to `PalettedContainer` and `ChunkSection` to get rid of code that slows down the placement of blocks. WARNING: This removes `PalettedContainer`'s thread safety! If you notice mod misbehavior, try turning this off.
+
+## threadedNoiseGeneration
+#### Default value: `true`
+Whether to allow the use of multiple threads to generate noise, speeding up terrain generation considerably.
 
 # Terrain configs
 
@@ -24,9 +35,17 @@ Whether to use a much faster but far less accurate square root function for the 
 #### Default value: `SIMPLEX`
 Changes between the 5 implemented noise generators. For more information [click here.](https://github.com/SuperCoder7979/simplexterrain/wiki/Noise-Implementations)
 
+## postProcessors
+#### Default value: `[]`
+Adds post processors for modifying the terrain after it's been generated. Currently there are only a couple, as this feature is still in development. Head over to the Post processors page for more information.
+
 ## baseHeight
 #### Default value: `100`
 The default elevation. Increasing this will shift the terrain up, and vice versa.
+
+## seaLevel
+#### Default value: `63`
+The default height of the ocean. Beaches generate between this height and the lowland starting height. At half of this height, deep ocean will spawn.
 
 ## baseOctaveAmount
 #### Default value: `11`
@@ -39,6 +58,10 @@ How many octaves the detail generator has.
 ## scaleOctaveAmount
 #### Default value: `2`
 How many octaves the scale factor generator has.
+
+## peaksOctaveAmount
+#### Default value: `2`
+How many octaves of extra mountain noise to generate. Setting this to 0 eliminates extra mountain noise.
 
 ## baseNoiseFrequencyCoefficient
 #### Default value: `0.75`
@@ -79,6 +102,18 @@ Detail noise will only generate when above this value.
 ## scaleNoiseThreshold
 #### Default value: `-0.02`
 Detail noise will only generate when the scale noise is above this value.
+
+## peaksFrequency
+#### Default value: `750.0`
+How clustered the extra mountain noise will be.
+
+## peaksSampleOffset
+#### Default value: `-0.33`
+The threshold for extra mountains to generate.
+
+## peaksAmplitude
+#### Default value: `280.0`
+How high up the extra mountain noise will generate.
 
 # Biome configs
 
