@@ -30,6 +30,7 @@ Here you can find some working presets for noise implementations that don't work
 
 ## Hyper Flat
 ![](https://cdn.discordapp.com/attachments/651608793880461322/652327104075268116/unknown.png)
+*I am become RTG 2, flattener of worlds*
 ```
 "noiseGenerator": "CUBIC",
 "baseOctaveAmount": 10,
@@ -39,11 +40,23 @@ Here you can find some working presets for noise implementations that don't work
 
 ## Foothills
 ![](https://cdn.discordapp.com/attachments/651608793880461322/652333136335732756/unknown.png)
+*Generates large hills very frequently*
 ```
 "baseOctaveAmount": 10,
 "baseNoiseFrequencyCoefficient": 0.15,
 "scaleAmplitudeHigh": 0.07,
 "scaleAmplitudeLow": 0.03
+```
+
+##Archipelago
+![](https://cdn.discordapp.com/attachments/651608067837919262/655630933478735882/unknown.png)
+*Generates large islands in vast amounts of shallow ocean. NOTE: This preset doesn't work with Simplex Caves!*
+```
+"baseHeight": 55,
+"baseOctaveAmount": 6,
+"baseNoiseFrequencyCoefficient": 0.45,
+"peaksOctaveAmount": 1,
+"lowlandStartHeight": 65,
 ```
 
 ### Want to contribute your own?
