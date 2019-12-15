@@ -52,11 +52,13 @@ Here you can find some working presets for noise implementations that don't work
 ![](https://cdn.discordapp.com/attachments/651608067837919262/655630933478735882/unknown.png)
 *Generates large islands in vast amounts of shallow ocean. NOTE: This preset doesn't work with Simplex Caves!*
 ```
-"baseHeight": 55,
+"baseHeight": 50,
 "baseOctaveAmount": 6,
-"baseNoiseFrequencyCoefficient": 0.45,
 "peaksOctaveAmount": 1,
+"peaksFrequency": 700.0,
+"baseNoiseFrequencyCoefficient": 0.45,
 "lowlandStartHeight": 65,
+"biomeScaleAmount": 8
 ```
 
 ### Want to contribute your own?
