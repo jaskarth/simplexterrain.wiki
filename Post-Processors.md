@@ -16,14 +16,14 @@ Rivers flow from higher terrain to lower terrain (usually) and ultimately end up
 Simplex caves are large and interconnected. They are mostly finished but require some more testing before they can be added as a default.
 
 ## Erosion Simulation
-![](https://cdn.discordapp.com/attachments/651607986661228599/655047821933674536/unknown.png)
+https://cdn.discordapp.com/attachments/546812532070023186/655962404982751232/unknown.png  
 *The word "simulation" is used very loosely around here.*
 #### Config name: `"EROSION"`
 #### Author: SuperCoder79
 Takes chunks out of the land in random areas, sometimes exposing stone. It's supposed to represent areas in the world where stone comes out of the ground. NOTE: Grass sometimes spawns in the air in eroded areas, sadly this is a vanilla bug that couldn't be fixed by us (Believe me, we tried *everything*).
 
 ## Rock Layers
-![](https://cdn.discordapp.com/attachments/651607986661228599/655510716849192960/unknown.png)
+https://cdn.discordapp.com/attachments/651607986661228599/655510716849192960/unknown.png  
 *I would like to thank the 1456 blocks of TNT who valiantly sacrificed themselves for this screenshot.*
 #### Config name `"STRATA"`
 #### Author: SuperCoder79
