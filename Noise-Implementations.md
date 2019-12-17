@@ -5,6 +5,7 @@ Starting with Simplex Terrain Generation 0.3.0, you can choose between 5 differe
 ### Some clarifications
 * When we mention a noise algorithm works "out of the box", it means that if you leave all the configs to the default and change just the `noiseGenerator` value it will create a world that is playable.
 * Vanilla's code has an average of 10 milliseconds per chunk. 
+* These millisecond values are relative and may change based on the hardware used. These are just some rough estimations that I found, it will definitely very from computer to computer.
 
 ## Simplex Noise
 ![](https://cdn.discordapp.com/attachments/546812532070023186/652291938187345951/unknown.png)
@@ -38,9 +39,9 @@ Cubic noise generates very smooth terrain, similar to Simplex and Perlin noise. 
 *Large divots in the terrain and tiny oceans! Who doesn't love tiny oceans?*
 #### Config option: `WORLEY`
 #### Speed: Slow! (Average 15 milliseconds per chunk)
-#### Authors: Steve Worley, Matt Pharr, saybur
+#### Authors: Steve Worley, Matt Pharr, saybur, SuperCoder79
 
-Worley noise, also known as cellular noise, is by far the most unique noise algorithm include in STG, but it has the unfortunate downside of being very slow due to the amount of calculations it has to make. It creates valleys and hills based on cellular boundaries, making it much different from the others. It *won't* work out of the box and will require at least some amount of tweaking to get a playable world (If you do run it without changing anything, the range of the generated terrain will be from y200 to y255). If you don't want to do the tweaking yourself, visit the [config presets page](https://github.com/SuperCoder7979/simplexterrain/wiki/Config-Presets) to find some examples that may work for you. If you want to use Worley noise but are dissatisfied with it's speed, try the [optimizations listed here.](https://github.com/SuperCoder7979/simplexterrain/wiki/Optimization)
+Worley noise, also known as cellular noise, is by far the most unique noise algorithm include in STG, but it has the unfortunate downside of being very slow due to the amount of calculations it has to make. It creates valleys and hills based on cellular boundaries, making it much different from the others. It *won't* work out of the box and will require at least some amount of tweaking to get a playable world (If you do run it without changing anything, the range of the generated terrain will be from y200 to y250). If you don't want to do the tweaking yourself, visit the [config presets page](https://github.com/SuperCoder7979/simplexterrain/wiki/Config-Presets) to find some examples that may work for you. If you want to use Worley noise but are dissatisfied with it's speed, try the [optimizations listed here.](https://github.com/SuperCoder7979/simplexterrain/wiki/Optimization)
 
 ##Valoeghese's Value Noise
 ![](https://cdn.discordapp.com/attachments/651608793880461322/652674253937967134/unknown.png)
