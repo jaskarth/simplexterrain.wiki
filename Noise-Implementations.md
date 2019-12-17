@@ -5,7 +5,7 @@ Starting with Simplex Terrain Generation 0.3.0, you can choose between 5 differe
 ### Some clarifications
 * When we mention a noise algorithm works "out of the box", it means that if you leave all the configs to the default and change just the `noiseGenerator` value it will create a world that is playable.
 * Vanilla's code has an average of 10 milliseconds per chunk. 
-* These millisecond values are relative and may change based on the hardware used. These are just some rough estimations that I found, it will definitely very from computer to computer.
+* These millisecond values are relative and will change based on the hardware used. These are just some rough estimations that I found, it will definitely very from computer to computer.
 
 ## Simplex Noise
 ![](https://cdn.discordapp.com/attachments/546812532070023186/652291938187345951/unknown.png)
