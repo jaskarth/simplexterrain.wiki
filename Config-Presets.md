@@ -61,5 +61,27 @@ Here you can find some working presets for noise implementations that don't work
 "biomeScaleAmount": 8
 ```
 
+## Hyperflat Archipelago
+![](https://cdn.discordapp.com/attachments/593962640607412252/658268848356589578/2019-12-22_07.22.10.png)
+*Generates massive islands with deep oceans! It's much more expansive than the regular archipelago.*
+#### Thank you Altimus for contributing this preset!
+```
+"baseHeight": 40,
+"baseOctaveAmount": 6,
+"peaksOctaveAmount": 1,
+"baseNoiseFrequencyCoefficient": 1.25,
+"baseNoiseSamplingFrequency": 2.0,
+"detailFrequency": 25.0,
+"scaleFrequencyExponent": 40.0,
+"peaksFrequency": 700.0,
+"peaksSampleOffset": -0.13,
+"peaksAmplitude": 177.0,
+"lowlandStartHeight": 66,
+"midlandStartHeight": 70,
+"highlandStartHeight": 165,
+"toplandStartHeight": 170,
+"biomeScaleAmount": 9
+```
+
 ### Want to contribute your own?
 If you want to add your own preset on here, ping SuperCoder79#3673 on our [Discord server](https://discord.gg/BuBGds9) with the edited lines in the config and a screenshot showing the change, and we will add it to this list, crediting you.
