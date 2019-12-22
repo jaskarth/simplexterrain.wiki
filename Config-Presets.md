@@ -66,6 +66,7 @@ Here you can find some working presets for noise implementations that don't work
 *Generates massive islands with deep oceans! It's much more expansive than the regular archipelago.*
 #### Thank you Altimus for contributing this preset!
 ```
+"noiseGenerator": "CUBIC",
 "baseHeight": 40,
 "baseOctaveAmount": 6,
 "peaksOctaveAmount": 1,
