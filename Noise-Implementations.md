@@ -43,7 +43,7 @@ Cubic noise generates very smooth terrain, similar to Simplex and Perlin noise. 
 
 Worley noise, also known as cellular noise, is by far the most unique noise algorithm include in STG, but it has the unfortunate downside of being very slow due to the amount of calculations it has to make. It creates valleys and hills based on cellular boundaries, making it much different from the others. It *won't* work out of the box and will require at least some amount of tweaking to get a playable world (If you do run it without changing anything, the range of the generated terrain will be from y200 to y250). If you don't want to do the tweaking yourself, visit the [config presets page](https://github.com/SuperCoder7979/simplexterrain/wiki/Config-Presets) to find some examples that may work for you. If you want to use Worley noise but are dissatisfied with it's speed, try the [optimizations listed here.](https://github.com/SuperCoder7979/simplexterrain/wiki/Optimization)
 
-##Valoeghese's Value Noise
+## Valoeghese's Value Noise
 ![](https://cdn.discordapp.com/attachments/651608793880461322/652674253937967134/unknown.png)
 *S M O O T H but also very hilly (not shown in this picture)*
 #### Config option: `VALUE`
