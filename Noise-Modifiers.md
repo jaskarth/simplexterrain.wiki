@@ -7,7 +7,7 @@ Noise modifiers are functions that change the shape of the land itself, instead 
 #### Since: 0.5.0
 #### Enabled by default: true
 #### Author: Valoeghese
-Peaks noise creates large mountains independent of the rest of the terrain, creating quite a bit of variability in the terrain.
+Peaks noise creates large mountains independent of the rest of the terrain, creating quite a bit of variability in the terrain. In 0.4.X versions they were part of the base terrain generator, but have been moved to a Noise Modifier as of 0.5.0.
 
 ## Mesas
 ![](https://cdn.discordapp.com/attachments/651608793880461322/657932690456182785/unknown.png)
