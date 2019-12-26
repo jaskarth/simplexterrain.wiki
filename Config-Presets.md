@@ -57,8 +57,7 @@ Here you can find some working presets for noise implementations that don't work
 "peaksOctaveAmount": 1,
 "peaksFrequency": 700.0,
 "baseNoiseFrequencyCoefficient": 0.45,
-"lowlandStartHeight": 65,
-"biomeScaleAmount": 8
+"lowlandStartHeight": 65
 ```
 
 ## Massive Archipelago
