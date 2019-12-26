@@ -90,7 +90,7 @@ The maximum scale factor.
 
 ## scaleAmplitudeLow
 #### Default value: `0.09`
-The minimum scale factor. This value is negated.
+The minimum scale factor. This value is negated before it is used.
 
 ## scaleFrequencyExponent
 #### Default value: `10.0`
@@ -137,3 +137,24 @@ The y value when mountain peaks start.
 ## biomeScaleAmount
 #### Default value: `7`
 Larger values make the biomes bigger while smaller numbers shrink them.
+
+# Temperature and humidity control for biomes
+
+## temperatureOctaveAmount
+#### Default value: `1`
+
+## humidityOctaveAmount
+#### Default value: `2`
+
+## temperatureFrequency
+#### Default value: `15.0`
+
+## humidityFrequency
+#### Default value: `11.0`
+
+## temperatureAmplitude
+#### Default value: `1.2`
+
+## humidityAmplitude
+#### Default value: `1.2`
+
