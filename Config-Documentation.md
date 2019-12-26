@@ -14,12 +14,9 @@ Whether to do mod compat with Winter Biomes and Traverse or not.
 #### Default value: `true`
 Whether to add more detail to the landscape or not. This decreases performance *very* slightly.
 
-## sacrificeAccuracyForSpeed
-#### Default value: `true`
-Whether to use a much faster but far less accurate square root function for the sake of speed. There is not much difference between this and the regular root function. It only affects Worley Noise.
-
 ## reloadConfigCommand
-#### Default value: `true`
+#### Default value: `false`
+Enables a method to reload the config from disk. NOTE: this doesn't work with threaded noise generation!!!! It will crash and you will be sad.
 
 ## optimizeChunkGenerationInvasively
 #### Default value: `true`
@@ -38,6 +35,10 @@ Changes between the 5 implemented noise generators. For more information [click 
 ## postProcessors
 #### Default value: `[]`
 Adds post processors for modifying the terrain after it's been generated. Currently there are only a couple, as this feature is still in development. Head over to the [Post processors](https://github.com/SuperCoder7979/simplexterrain/wiki/Post-Processors) page for more information.
+
+## terrainModifiers
+#### Default value: `["PEAKS", "MESA", "DOMES"]`
+Adds noise modifiers that change the shape of the terrain. They make the terrain more variable and interesting to visit. Check out the [Noise Modifiers](https://github.com/SuperCoder7979/simplexterrain/wiki/Noise-Modifiers) page for more information.
 
 ## baseHeight
 #### Default value: `100`
