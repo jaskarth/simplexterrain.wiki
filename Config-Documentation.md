@@ -9,6 +9,8 @@ If you don't want to change all the values yourself, try some [config presets!](
 4. [Temperature and Humidity Configs](https://github.com/SuperCoder7979/simplexterrain/wiki/Config-Documentation#temperature-and-humidity-control-for-biomes)
 
 
+
+
 # General configs
 ## configVersion
 #### Default value: Whatever version the mod is at
@@ -41,6 +43,8 @@ How many threads to use for noise generation if `threadedNoiseGeneration` is ena
 ## simplexIsDefault
 #### Default value: `false`
 Setting this to true will put the Simplex Terrain in the world generation options as the default, shifting everything by one. Useful for debugging or modpack makers, or for people who enjoy Simplex Terrain ;)
+
+
 
 # Terrain configs
 
@@ -132,6 +136,8 @@ The threshold for the Peaks noise modifier to generate. Setting this higher will
 #### Default value: `280.0`
 How high up the extra mountain noise will generate.
 
+
+
 # Biome configs
 
 ## lowlandStartHeight
@@ -153,6 +159,8 @@ The y value when the mountain peaks biome area starts.
 ## biomeScaleAmount
 #### Default value: `8`
 Larger values make the biomes bigger while smaller numbers shrink the biome size.
+
+
 
 # Temperature and humidity control for biomes
 
@@ -180,3 +188,12 @@ The minimum and maximum temperature. If you set this lower, the entire world wil
 #### Default value: `1.2`
 Does the same thing as the option above but with humidity.
 
+
+
+# Noise Modifier configs
+Noise modifier configs all have a version on them. As with the main config, don't change this!
+
+# Peaks Noise Modifier
+## comment
+#### Default value: `"The config for the peaks noise modifier remains in the main config for compatibility reasons."`
+Self explanatory :)
