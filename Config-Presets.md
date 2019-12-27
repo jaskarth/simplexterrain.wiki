@@ -48,7 +48,7 @@ Here you can find some working presets for noise implementations that don't work
 "scaleAmplitudeLow": 0.03
 ```
 
-##Archipelago
+## Archipelago
 ![](https://cdn.discordapp.com/attachments/651608067837919262/655630933478735882/unknown.png)
 *Generates large islands in vast amounts of shallow ocean. NOTE: This preset doesn't work with Simplex Caves!*
 ```
