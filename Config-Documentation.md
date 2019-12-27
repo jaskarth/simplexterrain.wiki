@@ -114,7 +114,7 @@ How clustered the Peaks noise modifier noise will be. Increasing this will incre
 
 ## peaksSampleOffset
 #### Default value: `-0.33`
-The threshold for the Peaks noise modifier to generate.
+The threshold for the Peaks noise modifier to generate. Setting this higher will increase the amount of
 
 ## peaksAmplitude
 #### Default value: `280.0`
@@ -146,19 +146,25 @@ Larger values make the biomes bigger while smaller numbers shrink the biome size
 
 ## temperatureOctaveAmount
 #### Default value: `1`
+Controls the amount of octaves of noise used in temperature calculation.
 
 ## humidityOctaveAmount
 #### Default value: `2`
+Controls the amount of octaves used in humidity calculation.
 
 ## temperatureFrequency
 #### Default value: `15.0`
+How spread out temperature changes are. Increasing this value will increase the temperature changes, making it more gradual.
 
 ## humidityFrequency
 #### Default value: `11.0`
+Does the same thing as the option above but modifies the humidity.
 
 ## temperatureAmplitude
 #### Default value: `1.2`
+The minimum and maximum temperature. If you set this lower, the entire world will be temperate without any major temperature changes. Setting it higher will increase the occurrences of temperature extremes.
 
 ## humidityAmplitude
 #### Default value: `1.2`
+Does the same thing as the option above but with humidity.
 
