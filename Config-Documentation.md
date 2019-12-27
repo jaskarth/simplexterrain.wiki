@@ -2,6 +2,14 @@
 Here you can find what all the config values represent. Numbers that don't have decimal points here only support integers!
 If you don't want to change all the values yourself, try some [config presets!](https://github.com/SuperCoder7979/simplexterrain/wiki/Config-Presets)
 
+# Table of contents
+1. [General Configs](https://github.com/SuperCoder7979/simplexterrain/wiki/Config-Documentation#general-configs)
+2. [Terrain Configs](https://github.com/SuperCoder7979/simplexterrain/wiki/Config-Documentation#terrain-configs)
+3. [Biome Configs](https://github.com/SuperCoder7979/simplexterrain/wiki/Config-Documentation#biome-configs)
+4. [Temperature and Humidity Configs](https://github.com/SuperCoder7979/simplexterrain/wiki/Config-Documentation#temperature-and-humidity-control-for-biomes)
+
+
+# General configs
 ## configVersion
 #### Default value: Whatever version the mod is at
 Simplex Terrain Generation uses this value to figure out when to update the config with new values. Don't change it!
