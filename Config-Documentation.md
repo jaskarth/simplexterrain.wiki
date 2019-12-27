@@ -8,7 +8,7 @@ Simplex Terrain Generation uses this value to figure out when to update the conf
 
 ## doModCompat
 #### Default value: `true`
-Whether to do mod compat with Winter Biomes and Traverse or not.
+Whether to do mod compat with Winter Biomes Mod, Traverse, and Terrestria.
 
 ## addDetailNoise
 #### Default value: `true`
@@ -26,11 +26,15 @@ Uses mixins to `PalettedContainer` and `ChunkSection` to get rid of code that sl
 #### Default value: `true`
 Whether to allow the use of multiple threads to generate noise, speeding up terrain generation considerably.
 
+## noiseGenerationThreads
+#### Default value: `2`
+How many threads to use for noise generation if `threadedNoiseGeneration` is enabled. You should set this to the amount of *physical cores* (not logical cores!) in your computer. If you set this too high, your world generation will actually slow down!
+
 # Terrain configs
 
 ## noiseGenerator
 #### Default value: `SIMPLEX`
-Changes between the 5 implemented noise generators. For more information [click here.](https://github.com/SuperCoder7979/simplexterrain/wiki/Noise-Implementations)
+Changes between the 5 implemented noise generators. For more information [visit the Noise Implementations page.](https://github.com/SuperCoder7979/simplexterrain/wiki/Noise-Implementations)
 
 ## postProcessors
 #### Default value: `[]`
@@ -50,31 +54,31 @@ The default height of the ocean. Beaches generate between this height and the lo
 
 ## baseOctaveAmount
 #### Default value: `11`
-How many octaves the base height generator has.
+How many octaves the base height terrain will generate. Each octave makes the terrain generation more hilly. With 12 octaves, you will have hills of 2x the height and 2x the size compared to 11 octaves. We have a function which ensures that the height does not go over y255, unless you decide to use 100 octaves or something 😄 Remember, each octave is it's own noise function and thus takes time to calculate!
 
 ## detailOctaveAmount
 #### Default value: `2`
-How many octaves the detail generator has.
+How many octaves the detail generator has. Adding more here will make more areas of the land "messy", and will make the messy areas more messy, so to speak.
 
 ## scaleOctaveAmount
 #### Default value: `2`
-How many octaves the scale factor generator has.
+How many octaves the scale factor generator has. Increasing or decreasing this value will make the land more or less hilly, respectively.
 
 ## peaksOctaveAmount
 #### Default value: `2`
-How many octaves of extra mountain noise to generate. Setting this to 0 eliminates extra mountain noise.
+How many octaves of extra mountain noise to generate. Setting this to 0 eliminates extra mountain noise, and setting it higher will make extra mountains taller and bigger.
 
 ## baseNoiseFrequencyCoefficient
 #### Default value: `0.75`
-How spread apart mountain peaks are, and how flat the land is.
+How spread apart mountain peaks are, and how flat the land is. Increasing this value will flatten the land and spread apart mountains. NOTE: This does not effect the Peaks noise modifier!
 
 ## baseNoiseSamplingFrequency
 #### Default value: `1.0`
-This does.... something
+Increases the sampling frequency. Changing this has the same effect as changing the value above.
 
 ## detailAmplitudeHigh
 #### Default value: `2.0`
-How high the detail noise will generate.
+How high the detail noise will generate. Increasing this will make detail noise more "messy".
 
 ## detailAmplitudeLow
 #### Default value: `4.0`
@@ -86,19 +90,19 @@ How clustered the detail noise will be.
 
 ## scaleAmplitudeHigh
 #### Default value: `0.2`
-The maximum scale factor.
+The maximum scale factor. Increasing this will make mountains jut up more, and reduce flat land. Decreasing this will make land changes more gradual. `0.2` is a nice balance so some areas increase in elevation greatly while others are flatter.
 
 ## scaleAmplitudeLow
 #### Default value: `0.09`
-The minimum scale factor. This value is negated before it is used.
+The minimum scale factor. This value is negated before it is used. Changing this has the same effect as the option above.
 
 ## scaleFrequencyExponent
 #### Default value: `10.0`
-How clustered high scale areas (high elevation) will be. This value is raised to the power of 2 (2^value).
+How clustered high scale areas (high elevation) will be. This value is raised to the power of 2 (2^value). Setting this high will increase the distance between areas with high elevation changes.
 
 ## detailNoiseThreshold
 #### Default value: `0.0`
-Detail noise will only generate when above this value.
+Detail noise will only generate when it's noise above this value. Setting it to 0.0 makes it so detail noise can only increase the terrain, not decrease it.
 
 ## scaleNoiseThreshold
 #### Default value: `-0.02`
@@ -106,11 +110,11 @@ Detail noise will only generate when the scale noise is above this value.
 
 ## peaksFrequency
 #### Default value: `750.0`
-How clustered the extra mountain noise will be.
+How clustered the Peaks noise modifier noise will be. Increasing this will increase the distance between which the Peaks noise modifier adds to the land and make the mountains flatter.
 
 ## peaksSampleOffset
 #### Default value: `-0.33`
-The threshold for extra mountains to generate.
+The threshold for the Peaks noise modifier to generate.
 
 ## peaksAmplitude
 #### Default value: `280.0`
@@ -120,23 +124,23 @@ How high up the extra mountain noise will generate.
 
 ## lowlandStartHeight
 #### Default value: `68`
-The y value when low lands start.
+The y value when the lowlands biome area starts.
 
 ## midlandStartHeight
 #### Default value: `90`
-The y value when forested areas start.
+The y value when the midlands biome area starts.
 
 ## highlandStartHeight
 #### Default value: `140`
-The y value when subalpine taigas start.
+The y value when the highlands biome area starts.
 
 ## toplandStartHeight
 #### Default value: `190`
-The y value when mountain peaks start.
+The y value when the mountain peaks biome area starts.
 
 ## biomeScaleAmount
-#### Default value: `7`
-Larger values make the biomes bigger while smaller numbers shrink them.
+#### Default value: `8`
+Larger values make the biomes bigger while smaller numbers shrink the biome size.
 
 # Temperature and humidity control for biomes
 
