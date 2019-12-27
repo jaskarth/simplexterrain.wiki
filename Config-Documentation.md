@@ -30,6 +30,10 @@ Whether to allow the use of multiple threads to generate noise, speeding up terr
 #### Default value: `2`
 How many threads to use for noise generation if `threadedNoiseGeneration` is enabled. You should set this to the amount of *physical cores* (not logical cores!) in your computer. If you set this too high, your world generation will actually slow down!
 
+## simplexIsDefault
+#### Default value: `false`
+Setting this to true will put the Simplex Terrain in the world generation options as the default, shifting everything by one. Useful for debugging or modpack makers, or for people who enjoy Simplex Terrain ;)
+
 # Terrain configs
 
 ## noiseGenerator
