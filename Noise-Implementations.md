@@ -7,12 +7,12 @@ Starting with Simplex Terrain Generation 0.3.0, you can choose between 5 differe
 * Vanilla's code has an average of 10 milliseconds per chunk. 
 * These millisecond values are relative and will change based on the hardware used. These are just some rough estimations that I found, it will definitely very from computer to computer.
 
-## Simplex Noise
+## OpenSimplex Noise
 ![](https://cdn.discordapp.com/attachments/546812532070023186/652291938187345951/unknown.png)
 *The original.*
 #### Config option: `SIMPLEX`
 #### Speed: Fast (Average 8 milliseconds per chunk)
-#### Author: Ken Perlin
+#### Author: KdotJPG
 
 Simplex noise is the basis behind this mod, hence the name! Before 0.3.0 it was the only noise function available to use. It's been fine tuned to create interesting terrain that is both fun and challenging to play on. If you want some variation in the terrain, head over to the config page to change it to whatever you wish!
 
