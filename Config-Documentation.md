@@ -194,6 +194,48 @@ Does the same thing as the option above but with humidity.
 Noise modifier configs all have a version on them. As with the main config, don't change this!
 
 # Peaks Noise Modifier
+#### File: `config/simplexterrain/noisemodifiers/peaks.json`
 ## comment
 #### Default value: `"The config for the peaks noise modifier remains in the main config for compatibility reasons."`
 Self explanatory :)
+
+# Mesa Noise Modifier
+
+
+# Fjord Noise Modifier
+#### File: `config/simplexterrain/noisemodifiers/fjords.json`
+
+## scale
+#### Default value: `980`
+Determines how far apart and large the fjords are. Increasing this will make them larger, and vice versa
+
+## threshold
+#### Default value: `0.13`
+Determines how far apart the fjords are. Increasing this value will make them closer together. Increasing this value too much will make them into small circles, so be careful!
+
+## size
+#### Default value: `0.04`
+Controls the size of the fjords. Increasing it will make them bigger and the generated land a bit taller. Decreasing it will make small
+
+## depthModifier
+#### Default value: `500.0`
+This value controls the depth of the fjord. Increasing it will make the fjord bigger, and vice versa.
+
+# Domes Noise Modifier
+#### File: `config/simplexterrain/noisemodifiers/domes.json`
+
+## octaves
+#### Default value: `3`
+The amount of octaves the noise generator uses.
+
+## frequency
+#### Default value: `200.0`
+How spread apart the domes/depressions in the terrain are. Increasing this value will spread it apart more, while making the areas bigger.
+
+## blocksReplaceAmt
+#### Default value: `40.0`
+How deep the domes/depressions are. Increasing this will make them deeper and vice versa.
+
+## replaceThreshold
+#### Default value: `0.0`
+How many domes/depressions to put onto the terrain. Increasing this value will decrease the amount of domes/depressions while decreasing it will increase the amount.
