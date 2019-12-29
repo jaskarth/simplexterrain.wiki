@@ -38,7 +38,7 @@ Whether to allow the use of multiple threads to generate noise, speeding up terr
 
 ## noiseGenerationThreads
 #### Default value: `2`
-How many threads to use for noise generation if `threadedNoiseGeneration` is enabled. You should set this to the amount of *physical cores* (not logical cores!) in your computer. If you set this too high, your world generation will actually slow down!
+How many threads to use for noise generation if `threadedNoiseGeneration` is enabled. You should set this to the amount of *physical cores* (not logical cores!) in your computer. If you set this too high, your world generation will actually slow down! **NOTE: This value must be a power of two!**
 
 ## simplexIsDefault
 #### Default value: `false`
