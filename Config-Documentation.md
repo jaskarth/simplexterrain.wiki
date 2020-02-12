@@ -70,7 +70,7 @@ The default height of the ocean. Beaches generate between this height and the lo
 
 ## baseOctaveAmount
 #### Default value: `11`
-How many octaves the base height terrain will generate. Each octave makes the terrain generation more hilly. With 12 octaves, you will have hills of 2x the height and 2x the size compared to 11 octaves. We have a function which ensures that the height does not go over y255, unless you decide to use 100 octaves or something 😄 Remember, each octave is it's own noise function and thus takes time to calculate!
+How many octaves the base height terrain will generate. Each octave makes the terrain generation more hilly. With 12 octaves, you will have more variation in hill size compared to 11 octaves. We have a function which ensures that the height does not go over y255. Remember, each octave is it's own noise function and thus takes time to calculate!
 
 ## detailOctaveAmount
 #### Default value: `2`
@@ -78,7 +78,7 @@ How many octaves the detail generator has. Adding more here will make more areas
 
 ## scaleOctaveAmount
 #### Default value: `2`
-How many octaves the scale factor generator has. Increasing or decreasing this value will make the land more or less hilly, respectively.
+How many octaves the scale factor generator has. Increasing or decreasing this value will make the land more or less variable in how hilly it is, respectively.
 
 ## peaksOctaveAmount
 #### Default value: `2`
