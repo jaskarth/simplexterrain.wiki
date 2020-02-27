@@ -7,7 +7,7 @@ Post processors are a way that you can add optional features to your terrain gen
 #### Config name: `"RIVERS"`
 #### Since: 0.4.0
 #### Author: Valoeghese
-Rivers flow from higher terrain to lower terrain (usually) and ultimately end up at the ocean. There are still a few bugs with them, as you can see in the screenshot.
+Rivers flow from higher terrain to lower terrain (usually) and ultimately end up at the ocean. There are still a few bugs with them, as you can see in the screenshot. This does not work with noise modifiers!
 
 ## Simplex Caves
 ![](https://cdn.discordapp.com/attachments/523251999899385875/653086482306826272/unknown.png)
@@ -31,5 +31,5 @@ Takes chunks out of the land in random areas, sometimes exposing stone. It's sup
 #### Config name `"STRATA"`
 #### Since: 0.4.3
 #### Author: SuperCoder79
-Separates the world into distinct rock layers! It may make survival hard, so keep that in mind. From experience, this works well with the Erosion post processor.
+Separates the world into distinct rock layers! It may make survival hard, so keep that in mind. This works well with the Erosion post processor.
 
